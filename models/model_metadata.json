@@ -1,0 +1,66 @@
+{
+  "best_model": "xgboost",
+  "feature_columns": [
+    "Gender",
+    "Company Type",
+    "WFH Setup Available",
+    "Designation",
+    "Resource Allocation",
+    "Mental Fatigue Score",
+    "Tenure Years"
+  ],
+  "risk_bins": [
+    0.0,
+    0.3,
+    0.7,
+    1.01
+  ],
+  "risk_labels": [
+    "Low Risk",
+    "Medium Risk",
+    "High Risk"
+  ],
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.8844,
+      "precision": 0.8831,
+      "recall": 0.8844,
+      "f1": 0.8828,
+      "roc_auc": 0.9498,
+      "cv_f1_mean": 0.8851,
+      "classification_report": "              precision    recall  f1-score   support\n\n   High Risk       0.82      0.71      0.76       440\n    Low Risk       0.87      0.82      0.85      1018\n Medium Risk       0.90      0.93      0.91      2868\n\n    accuracy                           0.88      4326\n   macro avg       0.86      0.82      0.84      4326\nweighted avg       0.88      0.88      0.88      4326\n"
+    },
+    "random_forest": {
+      "accuracy": 0.8904,
+      "precision": 0.8895,
+      "recall": 0.8904,
+      "f1": 0.8898,
+      "roc_auc": 0.9574,
+      "cv_f1_mean": 0.8901,
+      "classification_report": "              precision    recall  f1-score   support\n\n   High Risk       0.79      0.75      0.77       440\n    Low Risk       0.88      0.84      0.86      1018\n Medium Risk       0.91      0.93      0.92      2868\n\n    accuracy                           0.89      4326\n   macro avg       0.86      0.84      0.85      4326\nweighted avg       0.89      0.89      0.89      4326\n"
+    },
+    "xgboost": {
+      "accuracy": 0.9029,
+      "precision": 0.9022,
+      "recall": 0.9029,
+      "f1": 0.9018,
+      "roc_auc": 0.9696,
+      "cv_f1_mean": 0.8996,
+      "classification_report": "              precision    recall  f1-score   support\n\n   High Risk       0.83      0.76      0.80       440\n    Low Risk       0.91      0.84      0.87      1018\n Medium Risk       0.91      0.95      0.93      2868\n\n    accuracy                           0.90      4326\n   macro avg       0.88      0.85      0.87      4326\nweighted avg       0.90      0.90      0.90      4326\n"
+    },
+    "catboost": {
+      "accuracy": 0.9027,
+      "precision": 0.9019,
+      "recall": 0.9027,
+      "f1": 0.9016,
+      "roc_auc": 0.9698,
+      "cv_f1_mean": 0.9039,
+      "classification_report": "              precision    recall  f1-score   support\n\n   High Risk       0.84      0.76      0.80       440\n    Low Risk       0.90      0.84      0.87      1018\n Medium Risk       0.91      0.95      0.93      2868\n\n    accuracy                           0.90      4326\n   macro avg       0.89      0.85      0.87      4326\nweighted avg       0.90      0.90      0.90      4326\n"
+    },
+    "xgboost_tuned": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 150
+    }
+  }
+}
